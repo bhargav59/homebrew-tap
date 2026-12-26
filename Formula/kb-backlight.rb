@@ -1,8 +1,8 @@
 class KbBacklight < Formula
   desc "Control MacBook keyboard backlight with Cmd+F1 and Cmd+F2"
   homepage "https://github.com/bhargav59/mac-keyboard-backlight"
-  url "https://github.com/bhargav59/mac-keyboard-backlight/archive/refs/tags/v1.0.1.tar.gz"
-  sha256 "b200088b3e5cfa19a40b067be3fc5c816deb7d0783adb52e33e01a3e1a0896b5"
+  url "https://github.com/bhargav59/mac-keyboard-backlight/archive/refs/tags/v1.0.2.tar.gz"
+  sha256 "863b01b166ff5348d472da3f6aa24b6df9f66ed4f357b90a2e845b450e878de0"
   license "MIT"
 
   depends_on :macos
